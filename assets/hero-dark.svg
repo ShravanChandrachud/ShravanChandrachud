@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Shravan Chandrachud — AI &amp; Machine Learning Engineer">
+  <defs>
+    <!-- Deep dark-blue gradient matched to GitHub Dark README (#0d1117) -->
+    <linearGradient id="vb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0e1624"/>
+    </linearGradient>
+    <linearGradient id="vb-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="58%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+
+    <!-- Richer Super Saiyan Blue flame gradients -->
+    <linearGradient id="ssb-flame-outer" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.14"/>
+      <stop offset="35%" stop-color="#2563eb" stop-opacity="0.62"/>
+      <stop offset="72%" stop-color="#0ea5e9" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ssb-flame-inner" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.10"/>
+      <stop offset="45%" stop-color="#0ea5e9" stop-opacity="0.56"/>
+      <stop offset="82%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ssb-flame-stroke" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vb-aura-ambient" cx="50%" cy="52%" r="50%">
+      <stop offset="32%" stop-color="#2563eb" stop-opacity="0.30"/>
+      <stop offset="68%" stop-color="#1d4ed8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="vb-hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="48%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+
+    <clipPath id="vb-clip">
+      <rect x="2" y="2" width="896" height="246" rx="16"/>
+    </clipPath>
+    <filter id="ssb-blur-outer" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="6.5"/>
+    </filter>
+    <filter id="ssb-blur-inner" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.6"/>
+    </filter>
+    <filter id="vb-soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', Consolas, ui-monospace, monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#vb-clip)">
+    <rect x="0" y="0" width="900" height="250" fill="url(#vb-bg)"/>
+    <rect x="0" y="0" width="900" height="3" fill="url(#vb-accent)" opacity="0.88"/>
+
+    <!-- Left Executive Identity (Vertically Centered) -->
+    <g transform="translate(50, 74)">
+      <text x="0" y="28" fill="#f8fafc" font-size="38" font-weight="800" letter-spacing="-0.8" class="sans">Shravan Chandrachud</text>
+      <text x="2" y="59" fill="#38bdf8" font-size="16" font-weight="600" letter-spacing="0.4" class="mono">AI &amp; Machine Learning Engineer</text>
+
+      <rect x="0" y="75" width="124" height="2.5" rx="1.25" fill="url(#vb-accent)" opacity="0.88"/>
+
+      <text x="0" y="104" fill="#cbd5e1" font-size="14" class="sans">Building AI that Sees &amp; Thinks — Computer Vision, Deep Learning &amp; Agentic AI.</text>
+      <text x="0" y="126" fill="#8b949e" font-size="13.5" class="sans">M.S. CS @ Northeastern University (3.92 GPA) · Ex-AI R&amp;D Co-op @ Nokia</text>
+    </g>
+
+    <!-- Right Gogeta Blue Logo with Clean, Static Super Saiyan Blue Aura -->
+    <g>
+      <!-- Ambient Blue Glow -->
+      <circle cx="752" cy="128" r="102" fill="url(#vb-aura-ambient)"/>
+
+      <!-- Layer 1: Soft Blurred Outer Cobalt-to-Electric Blue Flame Aura -->
+      <path filter="url(#ssb-blur-outer)" fill="url(#ssb-flame-outer)" opacity="0.82"
+        d="M 752,196
+           C 710,196 678,176 672,146
+           C 666,120 676,102 683,84
+           C 686,98 691,98 696,86
+           C 700,66 710,50 723,39
+           C 722,55 729,57 736,46
+           C 743,35 748,26 752,20
+           C 757,28 762,36 768,46
+           C 775,57 782,54 782,39
+           C 795,50 804,67 808,86
+           C 813,98 818,97 821,84
+           C 828,102 838,120 832,146
+           C 826,176 794,196 752,196 Z"/>
+
+      <!-- Layer 2: Inner Electric Blue Flame Aura -->
+      <path filter="url(#ssb-blur-inner)" fill="url(#ssb-flame-inner)" opacity="0.72"
+        d="M 752,190
+           C 716,190 688,172 683,144
+           C 679,122 687,104 694,90
+           C 699,100 704,97 708,84
+           C 714,68 722,55 733,47
+           C 734,58 740,58 745,48
+           C 749,40 751,34 752,29
+           C 754,35 757,41 761,48
+           C 766,58 771,57 773,47
+           C 783,55 791,68 796,84
+           C 800,97 805,100 810,90
+           C 817,104 825,122 821,144
+           C 816,172 788,190 752,190 Z"/>
+
+      <!-- Layer 3: Subtle Crisp Blue Ki Outline -->
+      <path fill="none" stroke="url(#ssb-flame-stroke)" stroke-width="1.35" stroke-linecap="round" opacity="0.52"
+        d="M 684,154
+           C 676,128 683,104 692,88
+           C 697,98 703,95 708,82
+           C 714,64 723,51 734,43
+           C 735,54 741,54 746,44
+           C 750,36 751,31 752,27
+           C 754,32 757,37 760,44
+           C 765,54 770,54 772,43
+           C 782,51 791,64 796,82
+           C 801,95 807,98 812,88
+           C 821,104 828,128 820,154"/>
+
+      <!-- Gogeta Blue Medallion -->
+      <circle cx="752" cy="126" r="64" fill="#090d14" stroke="url(#vb-accent)" stroke-width="2.4"/>
+
+      <!-- Stylized Vector Gogeta Blue Hair + Single Bang + Metamoran Shoulders -->
+      <g transform="translate(752, 130) scale(0.94)">
+        <path d="M -42,26 C -48,12 -36,-2 -20,2 L -14,30 Z" fill="#facc15" stroke="#090d14" stroke-width="2"/>
+        <path d="M 42,26 C 48,12 36,-2 20,2 L 14,30 Z" fill="#facc15" stroke="#090d14" stroke-width="2"/>
+        <path d="M -24,14 L 0,34 L 24,14 L 28,44 L -28,44 Z" fill="#1e293b"/>
+        <rect x="-26" y="34" width="52" height="7" rx="3" fill="#38bdf8"/>
+        <path d="M -32,-4 L -40,-24 L -24,-22 L -30,-46 L -12,-34 L 2,-56 L 14,-34 L 32,-44 L 26,-20 L 40,-22 L 30,-2 L 18,4 L 8,-14 L 4,10 L -3,-12 L -18,4 Z"
+              fill="url(#vb-hair)" stroke="#e0f2fe" stroke-width="1.2" stroke-linejoin="round" filter="url(#vb-soft-glow)"/>
+        <polygon points="-14,6 -4,9 -12,11" fill="#e0f2fe"/>
+        <polygon points="14,6 4,9 12,11" fill="#e0f2fe"/>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1.5" y="1.5" width="897" height="247" rx="16" fill="none" stroke="#21262d" stroke-width="1.5"/>
+</svg>

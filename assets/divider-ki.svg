@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 8" width="900" height="8" role="img" aria-label="Flowing Gogeta Blue section divider">
+  <defs>
+    <!-- Soft edge fade mask so the flowing line blends smoothly on both ends -->
+    <linearGradient id="edge-fade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="88%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade-mask">
+      <rect x="0" y="0" width="900" height="8" fill="url(#edge-fade)"/>
+    </mask>
+
+    <!-- Seamlessly tiling 900px Gogeta Blue & Gold color wave repeated across 1800px -->
+    <linearGradient id="gogeta-flow" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="25%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="75%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <style>
+      .flow-bar {
+        animation: flowLR 5.5s linear infinite;
+      }
+      @keyframes flowLR {
+        from { transform: translateX(-900px); }
+        to { transform: translateX(0px); }
+      }
+    </style>
+  </defs>
+
+  <g mask="url(#fade-mask)">
+    <rect x="0" y="3" width="1800" height="2" rx="1" fill="url(#gogeta-flow)" class="flow-bar"/>
+  </g>
+</svg>
